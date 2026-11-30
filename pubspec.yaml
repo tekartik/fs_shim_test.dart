@@ -6,3 +6,6 @@ workspace:
   - packages/fs_idb_sqflite
   - repo_support
   - packages_flutter/fs_explorer_app
+  - exp1/exp1_common
+  - exp1/exp1_app
+  - exp1/exp1_support
